@@ -5,7 +5,8 @@
   "use strict";
 
   /* Fill these in when the links go live; an empty entry is shown as "soon". */
-  var LINKS = { paper: "https://arxiv.org/abs/2610.22372", code: "https://github.com/tasl-lab/LIBERO-PeRM", dataset: "https://huggingface.co/datasets/ZhixuLi/LIBERO-PeRM" };
+  var LINKS = { paper: "https://arxiv.org/abs/2610.22372", code: "https://github.com/tasl-lab/LIBERO-PeRM", dataset: "https://huggingface.co/datasets/ZhixuLi/LIBERO-PeRM",
+                taskdefs: "https://github.com/tasl-lab/LIBERO-PeRM/tree/main/LIBERO/dataset" };
 
   var TASKS = window.PERM_TASKS || [];
   var META = window.PERM_META || {};
