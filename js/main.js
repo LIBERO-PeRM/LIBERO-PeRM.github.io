@@ -115,7 +115,7 @@
         root.querySelector(".p-how").innerHTML = t.metrics.map(function (m) {
           return "<b>" + esc(t.metrics.length > 1 ? m.name : "Scored by") + (t.metrics.length > 1 ? ":</b> " : "</b> ") + esc(m.about) + ".";
         }).join(" ") + (t.note ? " " + esc(t.note) : "") + (t.held ? " This curve is still under review." : "") +
-          (t.hf ? ' <b>Released:</b> <a href="' + t.hf.pref + '" target="_blank" rel="noopener">' + t.hf.n_pref + " preference demonstrations</a>" +
+          (t.hf ? ' <b>Released:</b> <a href="' + t.hf.pref + '" target="_blank" rel="noopener">' + t.hf.n_pref + (t.hf.kind === "nopref" ? " no-preference" : " preference") + " demonstrations</a>" +
             (t.hf.no_pref ? ' and <a href="' + t.hf.no_pref + '" target="_blank" rel="noopener">' + t.hf.n_no_pref + " no-preference demonstrations</a>" : "") + " on Hugging Face." : "");
         root.querySelector(".readout").innerHTML = '<span class="r-title">Satisfaction at the end of the episode</span>' + t.final.map(function (f) {
           var m = t.metrics[f.m], row = lower(t.rows[f.r]);
