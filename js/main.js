@@ -131,7 +131,7 @@
           curves.title = "Per-step satisfaction and raw values for the rollouts in this clip (JSON)";
         } else curves.removeAttribute("href");
         hfLink.hidden = !t.hf;
-        if (t.hf) { hfLink.href = t.hf.pref; hfLink.title = "The released demonstrations for this task on Hugging Face (HDF5)"; }
+        if (t.hf) { hfLink.href = t.hf.pref; hfLink.title = "The released demonstrations for this task on Hugging Face (lossless LeRobot dataset)"; }
         else hfLink.removeAttribute("href");
         video.pause(); video.poster = t.poster; video.src = t.video; video.load();
         if (autoplay && !reduceMotion) video.play().catch(function () {});
